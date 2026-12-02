@@ -1,0 +1,22 @@
+{
+  "name": "wondr by BNI — Panduan Buka Rekening",
+  "short_name": "wondr by BNI",
+  "description": "Simulasi interaktif alur pembukaan rekening wondr by BNI untuk panduan petugas & nasabah.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F58220",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
